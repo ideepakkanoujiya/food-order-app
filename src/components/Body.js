@@ -9,7 +9,7 @@ function Body() {
 
   useEffect(() => {
     fetchData();
-  }, []);
+  }, []); 
 
   const fetchData = async () => {
     try {

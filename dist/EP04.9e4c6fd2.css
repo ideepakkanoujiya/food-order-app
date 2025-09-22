@@ -1,4 +1,5 @@
 .header {
+  background-color: #bef3e1;
   border: 1px solid #000;
   justify-content: space-between;
   display: flex;
@@ -6,6 +7,7 @@
 
 .logo img {
   width: 100px;
+  padding: 10px;
 }
 
 .nav-items {
@@ -70,7 +72,9 @@
 
 .login {
   cursor: pointer;
+  border-radius: 10px;
   padding: 0 20px;
+  font-weight: bolder;
 }
 
 .filter {
